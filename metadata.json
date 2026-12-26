@@ -1,0 +1,6 @@
+{
+  "name": "LumenMap Studio",
+  "description": "Cross-platform 3D projection-mapping studio with live 4-corner keystone homography warping, animated audio-reactive shaders, depth-map surfaces, and multi-device projector sync.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
